@@ -2,16 +2,23 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Hi%2C%20I%27m%20Ayush%20Saxena&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%7C%20Python%20Developer%20%7C%20Software%20Engineer&descAlignY=60&descSize=17" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0F2027,50:203A43,100:2C5364&height=260&section=header&text=Ayush%20Saxena&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=AI%20Engineer%20%7C%20Python%20Developer%20%7C%20Software%20Engineer&descAlignY=62&descSize=18" width="100%" alt="header" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00D1FF&center=true&vCenter=true&width=650&lines=Building+AI-Powered+Applications+%F0%9F%A4%96;Exploring+Machine+Learning+%26+GenAI+%F0%9F%A7%A0;Learning+RAG%2C+LLMs+%26+AI+Engineering+%F0%9F%9A%80;Turning+Ideas+Into+Real-World+Projects+%F0%9F%8C%B1" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D1FF&center=true&vCenter=true&width=700&lines=Building+AI-Powered+Applications+%F0%9F%A4%96;Exploring+Machine+Learning+%26+GenAI+%F0%9F%A7%A0;Learning+RAG%2C+LLMs+%26+AI+Engineering+%F0%9F%9A%80;Turning+Ideas+Into+Real-World+Projects+%F0%9F%8C%B1" alt="Typing SVG" />
 </a>
 
-<br/>
+<br/><br/>
+
+<a href="https://portfolio-ayush-azure.vercel.app"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20Portfolio-203A43?style=for-the-badge" alt="Portfolio" /></a>
+<a href="https://github.com/aayushgi?tab=repositories"><img src="https://img.shields.io/badge/%F0%9F%93%82%20Repositories-2C5364?style=for-the-badge" alt="Repositories" /></a>
+<a href="https://www.linkedin.com/in/ayush-saxena-69b554278"><img src="https://img.shields.io/badge/%F0%9F%92%BC%20Hire%20Me-0A66C2?style=for-the-badge" alt="Hire me" /></a>
+
+<br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=aayushgi&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="views" />
 <img src="https://img.shields.io/github/followers/aayushgi?style=for-the-badge&logo=github&color=2C5364" alt="followers" />
+<img src="https://img.shields.io/github/stars/aayushgi?style=for-the-badge&logo=github&color=203A43" alt="stars" />
 
 </div>
 
@@ -19,17 +26,43 @@
 
 ## 👨‍💻 About Me
 
+<table>
+<tr>
+<td width="62%" valign="top">
+
 Hey! I'm **Ayush Saxena**, a Computer Science undergraduate passionate about Artificial Intelligence, Machine Learning, and Software Development.
 
-- 🎓 Pursuing B.Tech in Computer Science & Engineering.
-- 🤖 Exploring AI Engineering, Generative AI, and Large Language Models.
-- 🧠 Learning RAG, LLM applications, NLP, and Machine Learning.
-- 💻 Building practical projects using Python, Django, FastAPI, and modern technologies.
-- 🔍 Interested in solving real-world problems through technology.
-- 🌱 Believe in learning by building and continuously improving.
-- 🤝 Open to internships, collaboration, and open-source contributions.
+- 🎓 Pursuing B.Tech in Computer Science & Engineering
+- 🤖 Exploring AI Engineering, Generative AI, and LLMs
+- 🧠 Learning RAG, LLM applications, NLP, and ML
+- 💻 Building projects with Python, Django, FastAPI
+- 🌱 Believe in learning by building
+- 🤝 Open to internships, collaboration & open-source
 
-**My goal:** To become an AI Engineer and build intelligent applications that solve real-world problems.
+**🎯 My goal:** become an AI Engineer and build intelligent applications that solve real-world problems.
+
+</td>
+<td width="38%" valign="top">
+
+```yaml
+name: Ayush Saxena
+role: AI Engineer (in the making)
+education: B.Tech CSE
+focus:
+  - RAG
+  - LLM Apps
+  - Machine Learning
+currently_building: ScholarLens
+favorite_language: Python
+open_to:
+  - Internships
+  - Collaboration
+  - Open Source
+```
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -37,64 +70,75 @@ Hey! I'm **Ayush Saxena**, a Computer Science undergraduate passionate about Art
 
 ### 🧠 ScholarLens – Knowledge Copilot
 
-An AI-powered document assistant designed to help users interact with their knowledge base and retrieve information from documents.
+An AI-powered document assistant that lets users chat with their knowledge base and retrieve answers from their documents.
 
-**Technologies:**
+```mermaid
+flowchart LR
+    A[📄 Documents] --> B[✂️ Chunking]
+    B --> C[🔢 BGE-M3 Embeddings]
+    C --> D[(🐘 PostgreSQL + pgvector)]
+    E[🙋 User Question] --> F[🔍 Retrieval]
+    D --> F
+    F --> G[🦙 Ollama LLM]
+    G --> H[💬 Answer with Context]
+```
 
-- Python & FastAPI
-- Ollama & LLMs
-- BGE-M3 Embeddings
-- PostgreSQL & pgvector
-- Redis
-- React & Vite
-- Retrieval-Augmented Generation (RAG)
+<div align="center">
 
-**Focus:** Understanding how production-oriented AI systems work, from document processing and embeddings to retrieval and LLM responses.
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+
+</div>
+
+**Focus:** understanding how production-oriented AI systems work, from document processing and embeddings to retrieval and LLM responses.
 
 ---
 
 ## 🛠️ Tech Stack & Tools
 
-### Programming Languages
+<div align="center">
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,js,html,css" alt="languages" />
-</p>
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css,django,fastapi,react,vite,tailwind,bootstrap&perline=11" alt="stack row 1" />
+<br/>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,sqlite,tensorflow,sklearn,opencv,git,github,vscode,postman&perline=11" alt="stack row 2" />
 
-### AI / Machine Learning
+<br/><br/>
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=tensorflow,sklearn,opencv" alt="ml" />
-</p>
+<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+<img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logoColor=white" alt="Groq" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
 
-- Machine Learning
-- Natural Language Processing (NLP)
-- Generative AI & LLMs
+</div>
+
+### 📈 Skill Meter
+
+| Skill | Level | Progress |
+| :---- | :---- | :------- |
+| 🐍 Python | Strong | `▰▰▰▰▰▰▰▰▱▱` 80% |
+| 🌐 Django / FastAPI | Good | `▰▰▰▰▰▰▰▱▱▱` 70% |
+| 🤖 Machine Learning | Growing | `▰▰▰▰▰▰▱▱▱▱` 60% |
+| 🧠 LLMs & RAG | Learning | `▰▰▰▰▰▱▱▱▱▱` 50% |
+| 🎨 Frontend (React) | Good | `▰▰▰▰▰▰▱▱▱▱` 60% |
+
+<details>
+<summary><b>🔎 What I'm exploring in AI (click to expand)</b></summary>
+
+<br/>
+
+- Machine Learning & Natural Language Processing (NLP)
+- Generative AI & Large Language Models
 - Retrieval-Augmented Generation (RAG)
 - Prompt Engineering
-- Vector Embeddings
+- Vector Embeddings & Semantic Search
 - Scikit-learn, Pandas, NumPy
 
-### Backend & Database
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=django,fastapi,postgres,mysql,redis,sqlite" alt="backend" />
-</p>
-
-### Frontend & Development Tools
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,bootstrap,git,github,vscode,postman" alt="frontend and tools" />
-</p>
-
-### AI & Developer Tools
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
-  <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logoColor=white" alt="Groq" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
-</p>
+</details>
 
 ---
 
@@ -120,7 +164,7 @@ An AI-powered document assistant designed to help users interact with their know
 
 ---
 
-## 🌟 Project Links
+## 🌟 Project Showcase
 
 <div align="center">
 
@@ -129,13 +173,13 @@ An AI-powered document assistant designed to help users interact with their know
 <a href="https://github.com/aayushgi/spotify"><img src="https://github-readme-stats.vercel.app/api/pin/?username=aayushgi&repo=spotify&theme=tokyonight&hide_border=true" alt="spotify" /></a>
 <a href="https://github.com/aayushgi/python"><img src="https://github-readme-stats.vercel.app/api/pin/?username=aayushgi&repo=python&theme=tokyonight&hide_border=true" alt="python" /></a>
 
+<br/><br/>
+
+<a href="https://online-admission-system-l9f1.onrender.com/"><img src="https://img.shields.io/badge/%F0%9F%8F%AB%20Live%20Demo-Admission%20System-203A43?style=for-the-badge" alt="Admission demo" /></a>
+<a href="https://movie-recommender-ayushgi.streamlit.app/"><img src="https://img.shields.io/badge/%F0%9F%8E%AC%20Live%20Demo-Movie%20Recommender-FF4B4B?style=for-the-badge" alt="Movie demo" /></a>
+<a href="https://portfolio-ayush-azure.vercel.app/"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20Live%20Demo-Portfolio-000000?style=for-the-badge" alt="Portfolio demo" /></a>
+
 </div>
-
-**Live Demos:**
-
-- [Online Admission System](https://online-admission-system-l9f1.onrender.com/)
-- [Movie Recommender](https://movie-recommender-ayushgi.streamlit.app/)
-- [Personal Portfolio](https://portfolio-ayush-azure.vercel.app/)
 
 ---
 
@@ -149,6 +193,18 @@ An AI-powered document assistant designed to help users interact with their know
 <br/>
 
 <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=aayushgi&theme=tokyonight&hide_border=true" alt="streak" />
+
+<br/><br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=aayushgi&theme=tokyo-night&hide_border=true&area=true" alt="activity graph" />
+
+</div>
+
+### 🏆 Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=aayushgi&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" alt="trophies" />
 
 </div>
 
@@ -166,6 +222,20 @@ An AI-powered document assistant designed to help users interact with their know
 
 ## 🎯 Learning Journey
 
+```mermaid
+timeline
+    title My AI Engineering Roadmap
+    Done : Python Fundamentals
+         : Web Dev with Django
+         : Basic Machine Learning
+         : ML-powered Apps
+    Now  : RAG & LLM Applications
+         : ScholarLens Project
+    Next : Deep Learning
+         : AI Agents & Agentic Workflows
+         : AI Deployment & MLOps
+```
+
 - [x] Python Programming Fundamentals
 - [x] Web Development with Django
 - [x] Basic Machine Learning
@@ -175,6 +245,22 @@ An AI-powered document assistant designed to help users interact with their know
 - [ ] Retrieval-Augmented Generation (RAG)
 - [ ] AI Agents & Agentic Workflows
 - [ ] AI Deployment & MLOps
+
+---
+
+## ⚡ Fun Facts
+
+<div align="center">
+
+| 🧩 | 🔭 | 🛠️ | 🎧 |
+| :-: | :-: | :-: | :-: |
+| Love solving puzzles & coding challenges | Always curious about new AI tools | Learning by building real projects | Best code written with music on |
+
+<br/>
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random dev quote" />
+
+</div>
 
 ---
 
